@@ -1,0 +1,92 @@
+{
+  "seed": 42,
+  "default_config": {
+    "scenario_name": "healthy",
+    "n_runs": 200,
+    "runs_per_lot": 5,
+    "pm_interval_runs": 40,
+    "reference_every_n_runs": 10,
+    "reference_dropout_probability": 0.0,
+    "tool_name": "Gauge B",
+    "nominal_cd_nm": 45.35,
+    "between_lot_sd_nm": 0.318,
+    "process_noise_sd_nm": 0.509,
+    "process_ar1_phi": 0.35,
+    "seasoning_slope_nm_per_wafer": -0.004,
+    "baseline_tool_offset_nm": 0.0,
+    "measurement_noise_sd_nm": 0.1028,
+    "reference_noise_sd_nm": 0.1028,
+    "reference_standard_cd_nm": 45.0,
+    "process_fault_mode": "none",
+    "process_fault_start_run": 80,
+    "process_ramp_slope_nm_per_run": 0.012,
+    "process_ramp_max_abs_nm": 1.2,
+    "process_step_nm": 1.0,
+    "metrology_fault_mode": "none",
+    "metrology_fault_start_run": 110,
+    "metrology_ramp_slope_nm_per_run": 0.009,
+    "metrology_ramp_max_abs_nm": 0.8,
+    "metrology_step_nm": 0.6
+  },
+  "scenario_overrides": {
+    "healthy": {
+      "scenario_name": "healthy"
+    },
+    "process_drift": {
+      "scenario_name": "process_drift",
+      "process_fault_mode": "ramp",
+      "process_fault_start_run": 80,
+      "process_ramp_slope_nm_per_run": 0.012,
+      "process_ramp_max_abs_nm": 1.2
+    },
+    "metrology_drift": {
+      "scenario_name": "metrology_drift",
+      "metrology_fault_mode": "ramp",
+      "metrology_fault_start_run": 110,
+      "metrology_ramp_slope_nm_per_run": 0.009,
+      "metrology_ramp_max_abs_nm": 0.8
+    },
+    "simultaneous_fault": {
+      "scenario_name": "simultaneous_fault",
+      "process_fault_mode": "ramp",
+      "process_fault_start_run": 80,
+      "metrology_fault_mode": "ramp",
+      "metrology_fault_start_run": 130
+    }
+  },
+  "model_feature_columns": [
+    "observed_cd_nm",
+    "reference_reading_nm",
+    "reference_error_nm",
+    "reference_available",
+    "wafers_since_pm"
+  ],
+  "ground_truth_columns": [
+    "true_cd_nm",
+    "lot_offset_nm",
+    "seasoning_effect_nm",
+    "process_noise_nm",
+    "process_fault_effect_nm",
+    "metrology_fault_effect_nm",
+    "measurement_noise_nm",
+    "process_fault_active",
+    "metrology_fault_active",
+    "fault_type"
+  ],
+  "metadata_columns": [
+    "run_id",
+    "lot_id",
+    "wafer_in_lot",
+    "maintenance_cycle",
+    "tool_name",
+    "scenario_name",
+    "reference_expected_nm",
+    "reference_due"
+  ],
+  "fault_labels": [
+    "healthy",
+    "process_drift",
+    "metrology_drift",
+    "simultaneous_fault"
+  ]
+}
