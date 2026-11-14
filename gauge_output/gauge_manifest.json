@@ -1,0 +1,48 @@
+{
+  "inputs": {
+    "Gauge A": "data/hw3_gauge_study_A.csv",
+    "Gauge B": "data/hw3_gauge_study_B.csv",
+    "scenario_manifest": "synthetic_output/scenario_manifest.json"
+  },
+  "config": {
+    "alpha": 0.05,
+    "between_lot_sd_nm": 0.318,
+    "process_noise_sd_nm": 0.509,
+    "healthy_process_sd_nm": 0.6001708090202321,
+    "metrology_step_nm": 0.6,
+    "simulator_measurement_noise_sd_nm": 0.1028,
+    "bias_demo_nm": 0.5,
+    "n_per_tool_tests": 6
+  },
+  "key_results": {
+    "Gauge A": {
+      "sd_repeatability_nm": 0.2265392574514773,
+      "sd_gauge_rr_nm": 0.3034373661650524,
+      "sd_part_nm": 0.621880797184965,
+      "pct_study_variation": 43.851804737584246,
+      "ndc": 2.8897295514812895,
+      "p_interaction": 0.5132544921187643,
+      "gauge_rr_pct_of_total_sd_vs_process": 45.11965139103502
+    },
+    "Gauge B": {
+      "sd_repeatability_nm": 0.1027850151205577,
+      "sd_gauge_rr_nm": 0.11071010530510156,
+      "sd_part_nm": 0.13022008826939635,
+      "pct_study_variation": 64.77266414732301,
+      "ndc": 1.6584784555469845,
+      "p_interaction": 0.44862655629154313,
+      "gauge_rr_pct_of_total_sd_vs_process": 18.140382380450077
+    }
+  },
+  "gauge_b_tool1_trial_diff": {
+    "mean_diff_nm": 0.09166000000000026,
+    "p": 0.005126791517514555,
+    "bonferroni_p": 0.03076074910508733
+  },
+  "files": [
+    "gauge_rr_components.csv",
+    "noise_scenarios.csv",
+    "trial_differences.csv",
+    "gauge_manifest.json"
+  ]
+}

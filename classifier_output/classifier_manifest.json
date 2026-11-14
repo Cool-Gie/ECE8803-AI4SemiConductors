@@ -1,0 +1,298 @@
+{
+  "notebook": "FaultClassifier.ipynb",
+  "shared_code_notebook": "StatisticalMonitoring.ipynb",
+  "shared_definition_cells_run": [
+    4,
+    6,
+    9,
+    11,
+    12,
+    18,
+    20,
+    24,
+    26,
+    28,
+    32,
+    35,
+    47
+  ],
+  "simulator_notebook": "DataSimulator.ipynb",
+  "false_alarm_target": 0.0027,
+  "classes": [
+    "healthy",
+    "process",
+    "metrology",
+    "both"
+  ],
+  "decision": {
+    "tau_cause": 0.6,
+    "gate_quiet_runs": 5,
+    "gate": "a cause is named only if a reference was used since the alarm episode began"
+  },
+  "train_policies": [
+    [
+      5,
+      false
+    ],
+    [
+      10,
+      false
+    ],
+    [
+      40,
+      false
+    ],
+    [
+      40,
+      true
+    ]
+  ],
+  "fault_sizes_nm": {
+    "train": {
+      "step": [
+        0.4,
+        1.2
+      ],
+      "slope": [
+        0.006,
+        0.015
+      ]
+    },
+    "small": {
+      "step": [
+        0.2,
+        0.4
+      ],
+      "slope": [
+        0.003,
+        0.006
+      ]
+    },
+    "large": {
+      "step": [
+        1.2,
+        1.6
+      ],
+      "slope": [
+        0.015,
+        0.02
+      ]
+    }
+  },
+  "ramp_runs": 100,
+  "kinds": [
+    "process step",
+    "process ramp",
+    "metrology step",
+    "metrology ramp",
+    "process then metrology",
+    "metrology then process"
+  ],
+  "n_train_histories": 2400,
+  "train_kind_p": [
+    0.22,
+    0.13,
+    0.13,
+    0.13,
+    0.13,
+    0.13,
+    0.13
+  ],
+  "n_histories": {
+    "fit": 50,
+    "calibration": 1000,
+    "healthy_test": 500,
+    "drift_per_scenario": 150,
+    "validation": 500,
+    "unseen_per_kind": 150,
+    "runs_per_history": 200
+  },
+  "seeds": {
+    "fit": 1000,
+    "calibration": 2000,
+    "healthy_test": 3000,
+    "drift": 4000,
+    "drift_stride_per_scenario": 1000,
+    "onset_rng_tag": 9,
+    "train": 10000,
+    "train_rng_tag": 11,
+    "validation": 20000,
+    "unseen": 40000,
+    "unseen_stride_per_kind": 1000,
+    "unseen_rng_tag": 13
+  },
+  "features": [
+    "z_raw_01",
+    "z_raw_02",
+    "z_raw_05",
+    "mean_raw_5",
+    "mean_raw_20",
+    "slope_raw_20",
+    "z_corr_02",
+    "cd_q",
+    "ref_q",
+    "bias_hat_sd",
+    "ref_last",
+    "ref_prev_diff",
+    "ref_mean3",
+    "ref_age",
+    "gap_nm",
+    "shift_age",
+    "ref_after_shift"
+  ],
+  "features_cd_only": [
+    "z_raw_01",
+    "z_raw_02",
+    "z_raw_05",
+    "mean_raw_5",
+    "mean_raw_20",
+    "slope_raw_20",
+    "shift_age"
+  ],
+  "excluded_on_purpose": [
+    "run_id",
+    "run",
+    "scenario_name",
+    "n_refs",
+    "n_references",
+    "process_fault_active",
+    "metrology_fault_active",
+    "fault_type",
+    "true_cd_nm",
+    "onset"
+  ],
+  "shift_z": 1.5,
+  "model": {
+    "type": "HistGradientBoostingClassifier",
+    "settings": {
+      "max_iter": 200,
+      "learning_rate": 0.1,
+      "random_state": 0
+    },
+    "models": [
+      "all features",
+      "CD only (no reference)"
+    ]
+  },
+  "alarm_threshold_per_policy": {
+    "all features": {
+      "every 5": 0.9365494482757568,
+      "every 10": 0.9329823907197717,
+      "every 20": 0.9475415540158836,
+      "every 40": 0.9500393119481351,
+      "every 20 + on demand": 0.939770327598188,
+      "every 40 + on demand": 0.9500393119481351
+    },
+    "CD only (no reference)": {
+      "every 5": 0.9355264357802603,
+      "every 10": 0.9355264357802603,
+      "every 20": 0.9355264357802603,
+      "every 40": 0.9355264357802603,
+      "every 20 + on demand": 0.9355264357802603,
+      "every 40 + on demand": 0.9355264357802603
+    }
+  },
+  "monitor_limits_per_policy": {
+    "every 5": {
+      "L_cd": 24.255752949265908,
+      "L_ref": 10.398785430462569
+    },
+    "every 10": {
+      "L_cd": 24.373260376185193,
+      "L_ref": 10.52562061976237
+    },
+    "every 20": {
+      "L_cd": 24.335055410312485,
+      "L_ref": 10.387257697182143
+    },
+    "every 40": {
+      "L_cd": 24.136998409713737,
+      "L_ref": 10.391550234848586
+    },
+    "every 20 + on demand": {
+      "L_cd": 24.335055410312485,
+      "L_ref": 10.387257697182143
+    },
+    "every 40 + on demand": {
+      "L_cd": 24.136998409713737,
+      "L_ref": 10.391550234848586
+    }
+  },
+  "policies": [
+    {
+      "label": "every 5",
+      "every": 5,
+      "on_demand": false
+    },
+    {
+      "label": "every 10",
+      "every": 10,
+      "on_demand": false
+    },
+    {
+      "label": "every 20",
+      "every": 20,
+      "on_demand": false
+    },
+    {
+      "label": "every 40",
+      "every": 40,
+      "on_demand": false
+    },
+    {
+      "label": "every 20 + on demand",
+      "every": 20,
+      "on_demand": true
+    },
+    {
+      "label": "every 40 + on demand",
+      "every": 40,
+      "on_demand": true
+    }
+  ],
+  "scenarios": {
+    "process ramp": {
+      "process": [
+        "ramp",
+        0
+      ]
+    },
+    "process step": {
+      "process": [
+        "step",
+        0
+      ]
+    },
+    "metrology ramp": {
+      "metrology": [
+        "ramp",
+        0
+      ]
+    },
+    "metrology step": {
+      "metrology": [
+        "step",
+        0
+      ]
+    },
+    "process then metrology": {
+      "process": [
+        "ramp",
+        0
+      ],
+      "metrology": [
+        "ramp",
+        50
+      ]
+    }
+  },
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.4",
+  "outputs": [
+    "healthy_test.csv",
+    "diagnosis_results.csv",
+    "unseen_sizes.csv",
+    "shortcut_probe.csv",
+    "classifier_manifest.json"
+  ]
+}
