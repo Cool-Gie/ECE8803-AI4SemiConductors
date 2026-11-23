@@ -7,3 +7,20 @@ Sensor readings used throughout the semiconductor manufacturing process can indi
 We will create a model to distinguish between process disturbances and sensor drift using filtering, SPC, and fault classification. Using the datasets available in Module 5, we will create scenarios to simulate sensor drifts and at the same time process faults. The model will then classify the source of the observed deviations.
 
 Performance will be evaluated using detection delay, false-alarm rate, and classification accuracy for each drift type. We will also examine cases where the measurements do not clearly identify the cause. The goal is to determine when the model can support a maintenance decision and when additional measurements are needed. We will demonstrate the method on simulated process data and discuss its applicability and limitations for semiconductor equipment.
+
+## Running the notebooks
+
+| Notebook | What it does | Run time |
+|---|---|---|
+| `DataAnalysis.ipynb` | Analysis of the course data sets | short |
+| `DataSimulator.ipynb` | CD-stream simulator with reference measurements; writes `synthetic_output/` | short |
+| `GaugeStudy.ipynb` | Gauge R&R and what a repeatability study can and cannot show; writes `gauge_output/` | about 1 min |
+| `DriftDiagnosis.ipynb` | Rule baseline, ML classifier, Kalman filter, reference scheduling and ablations; writes `results/` | about 2 min (full) |
+
+Setup:
+
+```
+pip install -r requirements.txt
+```
+
+`DriftDiagnosis.ipynb` reads the simulator directly from `DataSimulator.ipynb`, so the two must sit in the same folder. It needs scikit-learn 1.0 or newer; its first cell checks the installed versions. Open it and run all cells. `QUICK = True` in the setup cell gives a short check run in under a minute (results go to `results_quick/` and are not the reported numbers).
