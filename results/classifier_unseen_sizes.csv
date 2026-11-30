@@ -1,33 +1,33 @@
 sizes,step_nm_range,slope_nm_per_run_range,policy,scenario,method,n_histories,p_detect,median_delay_detect,p_ever_correct,median_delay_correct,p_first_call_correct,mean_frac_correct,first_call_process,first_call_metrology,first_call_both,first_call_none
 small,"(0.2, 0.4)","(0.003, 0.006)",every 10,process step,rule baseline,150,0.37333333333333335,inf,0.16666666666666666,inf,0.16666666666666666,0.0028001255245521488,25,0,0,125
-small,"(0.2, 0.4)","(0.003, 0.006)",every 10,process step,classifier (all features),150,0.5533333333333333,107.5,0.36666666666666664,inf,0.36,0.031039108557377102,54,0,1,95
+small,"(0.2, 0.4)","(0.003, 0.006)",every 10,process step,classifier (all features),150,0.5666666666666667,106.5,0.35333333333333333,inf,0.3466666666666667,0.032699198152058045,52,0,1,97
 small,"(0.2, 0.4)","(0.003, 0.006)",every 10,process ramp,rule baseline,150,0.41333333333333333,inf,0.18,inf,0.18,0.003504130646918242,27,1,0,122
-small,"(0.2, 0.4)","(0.003, 0.006)",every 10,process ramp,classifier (all features),150,0.54,123.5,0.4,inf,0.4,0.03062404573132108,60,1,0,89
+small,"(0.2, 0.4)","(0.003, 0.006)",every 10,process ramp,classifier (all features),150,0.54,123.5,0.3933333333333333,inf,0.3933333333333333,0.03004928347711249,59,2,1,88
 small,"(0.2, 0.4)","(0.003, 0.006)",every 10,metrology step,rule baseline,150,1.0,15.0,1.0,16.0,0.9666666666666667,0.8076186859357886,2,145,3,0
-small,"(0.2, 0.4)","(0.003, 0.006)",every 10,metrology step,classifier (all features),150,1.0,12.0,1.0,15.0,0.9733333333333334,0.7510055505811312,0,146,4,0
+small,"(0.2, 0.4)","(0.003, 0.006)",every 10,metrology step,classifier (all features),150,1.0,12.0,1.0,14.0,0.9466666666666667,0.7517693256669059,2,142,6,0
 small,"(0.2, 0.4)","(0.003, 0.006)",every 10,metrology ramp,rule baseline,150,1.0,52.0,1.0,52.5,0.9933333333333333,0.505729739327351,1,149,0,0
-small,"(0.2, 0.4)","(0.003, 0.006)",every 10,metrology ramp,classifier (all features),150,1.0,51.0,1.0,55.0,0.9533333333333334,0.45840454648958,2,143,5,0
+small,"(0.2, 0.4)","(0.003, 0.006)",every 10,metrology ramp,classifier (all features),150,1.0,52.5,1.0,55.0,0.9733333333333334,0.46015018742884933,2,146,2,0
 small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,process step,rule baseline,150,0.38,inf,0.26,inf,0.26,0.008615011881958278,39,0,1,110
-small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,process step,classifier (all features),150,0.6266666666666667,95.5,0.2733333333333333,inf,0.26666666666666666,0.027354783343667095,40,0,2,108
+small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,process step,classifier (all features),150,0.6266666666666667,91.0,0.29333333333333333,inf,0.2866666666666667,0.028914945130981192,43,0,2,105
 small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,process ramp,rule baseline,150,0.42,inf,0.2866666666666667,inf,0.2866666666666667,0.008116227398224993,43,0,0,107
-small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,process ramp,classifier (all features),150,0.5733333333333334,120.0,0.32,inf,0.32,0.024358068027281105,48,0,0,102
+small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,process ramp,classifier (all features),150,0.5933333333333334,105.0,0.3333333333333333,inf,0.32,0.023816226645843437,48,0,2,100
 small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,metrology step,rule baseline,150,0.9133333333333333,53.0,0.9066666666666666,56.5,0.8333333333333334,0.4786211004399752,8,125,4,13
-small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,metrology step,classifier (all features),150,0.9733333333333334,28.0,0.8733333333333333,58.5,0.8066666666666666,0.3775786461501477,3,121,10,16
+small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,metrology step,classifier (all features),150,0.9666666666666667,30.5,0.8733333333333333,57.5,0.8066666666666666,0.3800355054755726,3,121,9,17
 small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,metrology ramp,rule baseline,150,0.9,88.0,0.9,90.0,0.82,0.2272393740604441,6,123,6,15
-small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,metrology ramp,classifier (all features),150,0.9266666666666666,74.5,0.8933333333333333,89.5,0.82,0.18795331828236758,2,123,11,14
+small,"(0.2, 0.4)","(0.003, 0.006)",every 40 + on demand,metrology ramp,classifier (all features),150,0.92,72.5,0.86,94.0,0.7866666666666666,0.18015679162058287,2,118,11,19
 large,"(1.2, 1.6)","(0.015, 0.02)",every 10,process step,rule baseline,150,1.0,5.0,1.0,11.0,1.0,0.7127318250226823,150,0,0,0
-large,"(1.2, 1.6)","(0.015, 0.02)",every 10,process step,classifier (all features),150,1.0,7.0,1.0,12.0,0.98,0.8526783612181154,147,0,3,0
+large,"(1.2, 1.6)","(0.015, 0.02)",every 10,process step,classifier (all features),150,1.0,6.0,1.0,12.0,0.9866666666666667,0.8544988268162793,148,0,2,0
 large,"(1.2, 1.6)","(0.015, 0.02)",every 10,process ramp,rule baseline,150,1.0,49.0,1.0,60.5,1.0,0.34266130357543534,150,0,0,0
-large,"(1.2, 1.6)","(0.015, 0.02)",every 10,process ramp,classifier (all features),150,1.0,45.0,1.0,51.0,0.9866666666666667,0.5048654828516315,148,0,2,0
+large,"(1.2, 1.6)","(0.015, 0.02)",every 10,process ramp,classifier (all features),150,1.0,45.0,1.0,51.0,1.0,0.5048244483952222,150,0,0,0
 large,"(1.2, 1.6)","(0.015, 0.02)",every 10,metrology step,rule baseline,150,1.0,3.0,1.0,7.0,0.5266666666666666,0.9058367982558889,0,79,71,0
-large,"(1.2, 1.6)","(0.015, 0.02)",every 10,metrology step,classifier (all features),150,1.0,4.0,1.0,5.0,0.8933333333333333,0.8363679738130355,0,134,16,0
+large,"(1.2, 1.6)","(0.015, 0.02)",every 10,metrology step,classifier (all features),150,1.0,4.0,1.0,5.0,0.8733333333333333,0.8175837050048511,0,131,19,0
 large,"(1.2, 1.6)","(0.015, 0.02)",every 10,metrology ramp,rule baseline,150,1.0,23.0,1.0,23.0,0.9933333333333333,0.7923214778437314,1,149,0,0
-large,"(1.2, 1.6)","(0.015, 0.02)",every 10,metrology ramp,classifier (all features),150,1.0,22.5,1.0,24.0,0.9733333333333334,0.7009320649178151,1,146,3,0
+large,"(1.2, 1.6)","(0.015, 0.02)",every 10,metrology ramp,classifier (all features),150,1.0,22.0,1.0,24.0,0.9733333333333334,0.694241086177276,0,146,4,0
 large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,process step,rule baseline,150,1.0,4.5,1.0,6.0,1.0,0.8172016290902604,150,0,0,0
-large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,process step,classifier (all features),150,1.0,7.0,0.9933333333333333,12.0,0.9733333333333334,0.7804497847923753,146,0,4,0
+large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,process step,classifier (all features),150,1.0,7.0,1.0,11.0,0.9866666666666667,0.7929367197036647,148,0,2,0
 large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,process ramp,rule baseline,150,1.0,49.0,1.0,53.0,1.0,0.4152851051619836,150,0,0,0
-large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,process ramp,classifier (all features),150,1.0,44.0,1.0,51.0,0.9933333333333333,0.481394732051768,149,0,1,0
+large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,process ramp,classifier (all features),150,1.0,44.0,1.0,51.0,1.0,0.47858850586134055,150,0,0,0
 large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,metrology step,rule baseline,150,1.0,4.0,1.0,8.0,0.29333333333333333,0.8404956294425562,0,44,106,0
-large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,metrology step,classifier (all features),150,1.0,4.0,1.0,5.0,0.98,0.6435060790162787,0,147,3,0
+large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,metrology step,classifier (all features),150,1.0,4.0,1.0,5.0,0.9666666666666667,0.6380200106259679,0,145,5,0
 large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,metrology ramp,rule baseline,150,1.0,41.0,1.0,42.5,0.7866666666666666,0.4795763432520161,2,118,30,0
-large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,metrology ramp,classifier (all features),150,1.0,31.0,1.0,42.0,0.94,0.44898393855564384,0,141,9,0
+large,"(1.2, 1.6)","(0.015, 0.02)",every 40 + on demand,metrology ramp,classifier (all features),150,1.0,32.0,1.0,41.0,0.9466666666666667,0.4452087744786674,0,142,8,0
