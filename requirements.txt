@@ -13,3 +13,4 @@ matplotlib>=3.4    # tested 3.11.2
 scikit-learn>=1.0  # tested 1.9.1 (FaultClassifier only)
 seaborn            # used by DataAnalysis.ipynb
 jupyter
+gradio>=6.33.0     # tested 6.33.0 (app.py demo only; the notebooks do not need it)
