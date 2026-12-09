@@ -1,0 +1,1511 @@
+{
+  "quick_mode": false,
+  "note": "reported numbers (QUICK = False)",
+  "simulator_notebook": "DataSimulator.ipynb",
+  "sample_dir": "synthetic_output",
+  "false_alarm_target": 0.0027,
+  "versions": {
+    "python": "3.12.2",
+    "numpy": "1.26.4",
+    "pandas": "1.5.3",
+    "scipy": "1.11.4",
+    "scikit_learn": "1.4.2",
+    "matplotlib": "3.11.2"
+  },
+  "config": {
+    "simulator_notebook": "DataSimulator.ipynb",
+    "sample_dir": "synthetic_output",
+    "output_dir": "results",
+    "far": 0.0027,
+    "far_sweep": [
+      0.001,
+      0.0027,
+      0.01
+    ],
+    "dense_reference": {
+      "reference_every_n_runs": 1
+    },
+    "n_fit": 50,
+    "n_cal": 1000,
+    "n_test": 500,
+    "n_drift": 150,
+    "run_length": 200,
+    "seed_fit": 1000,
+    "seed_cal": 2000,
+    "seed_test": 3000,
+    "seed_drift": 4000,
+    "seed_drift_stride": 1000,
+    "onset_seed_tag": 9,
+    "onset_low": 50,
+    "onset_high": 120,
+    "second_fault_gap_runs": 50,
+    "lam_cd": 0.2,
+    "lam_ref": 0.4,
+    "compare_policy": "every 10",
+    "compare_scenarios": [
+      "process step",
+      "process ramp"
+    ],
+    "policies": [
+      {
+        "label": "every 5",
+        "every": 5,
+        "on_demand": false
+      },
+      {
+        "label": "every 10",
+        "every": 10,
+        "on_demand": false
+      },
+      {
+        "label": "every 20",
+        "every": 20,
+        "on_demand": false
+      },
+      {
+        "label": "every 40",
+        "every": 40,
+        "on_demand": false
+      },
+      {
+        "label": "every 20 + on demand",
+        "every": 20,
+        "on_demand": true
+      },
+      {
+        "label": "every 40 + on demand",
+        "every": 40,
+        "on_demand": true
+      }
+    ],
+    "scenarios": {
+      "process ramp": {
+        "process": [
+          "ramp",
+          0
+        ]
+      },
+      "process step": {
+        "process": [
+          "step",
+          0
+        ]
+      },
+      "metrology ramp": {
+        "metrology": [
+          "ramp",
+          0
+        ]
+      },
+      "metrology step": {
+        "metrology": [
+          "step",
+          0
+        ]
+      },
+      "process then metrology": {
+        "process": [
+          "ramp",
+          0
+        ],
+        "metrology": [
+          "ramp",
+          50
+        ]
+      }
+    },
+    "single_scenarios": [
+      "process step",
+      "process ramp",
+      "metrology step",
+      "metrology ramp"
+    ],
+    "focus_policies": [
+      "every 10",
+      "every 40 + on demand"
+    ],
+    "classes": [
+      "healthy",
+      "process",
+      "metrology",
+      "both"
+    ],
+    "tau_cause": 0.6,
+    "gate_quiet": 5,
+    "train_policies": [
+      [
+        5,
+        false
+      ],
+      [
+        10,
+        false
+      ],
+      [
+        40,
+        false
+      ],
+      [
+        40,
+        true
+      ]
+    ],
+    "sizes": {
+      "train": {
+        "step": [
+          0.4,
+          1.2
+        ],
+        "slope": [
+          0.006,
+          0.015
+        ]
+      },
+      "small": {
+        "step": [
+          0.2,
+          0.4
+        ],
+        "slope": [
+          0.003,
+          0.006
+        ]
+      },
+      "large": {
+        "step": [
+          1.2,
+          1.6
+        ],
+        "slope": [
+          0.015,
+          0.02
+        ]
+      }
+    },
+    "ramp_runs": 100,
+    "kinds": [
+      "process step",
+      "process ramp",
+      "metrology step",
+      "metrology ramp",
+      "process then metrology",
+      "metrology then process"
+    ],
+    "n_train": 2400,
+    "train_kind_p": [
+      0.22,
+      0.13,
+      0.13,
+      0.13,
+      0.13,
+      0.13,
+      0.13
+    ],
+    "train_rng_tag": 11,
+    "seed_train": 10000,
+    "n_val_clf": 500,
+    "seed_val_clf": 20000,
+    "n_unseen": 150,
+    "unseen_rng_tag": 13,
+    "seed_unseen": 40000,
+    "seed_unseen_stride": 1000,
+    "unseen_sizes": [
+      "small",
+      "large"
+    ],
+    "shift_z": 1.5,
+    "slope_window": 20,
+    "model": {
+      "max_iter": 200,
+      "learning_rate": 0.1,
+      "random_state": 0
+    },
+    "q_grid": [
+      1e-05,
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "tune_every": 10,
+    "tune_n_cal": 300,
+    "n_val_kf": 60,
+    "seed_val_kf": 70000,
+    "seed_val_kf_stride": 1000,
+    "val_kf_onset_tag": 19,
+    "phi_range": [
+      0.05,
+      0.95
+    ],
+    "var_c_cap": 0.95,
+    "fixed_intervals": [
+      5,
+      10,
+      15,
+      20,
+      30,
+      40,
+      60,
+      80,
+      200
+    ],
+    "on_demand_bases": [
+      40,
+      80,
+      200
+    ],
+    "warning_quantiles": [
+      0.99,
+      0.95,
+      0.9
+    ],
+    "warning_gap": 10,
+    "ref_limit_borrow": {
+      "from_every": 40,
+      "for_every_at_least": 80
+    },
+    "n_boot": 2000,
+    "boot_seed": 0,
+    "cost": {
+      "reference": 1.0,
+      "false_alarm_history": 20.0,
+      "fault_cost_per_run": [
+        0.5,
+        2.0,
+        10.0
+      ],
+      "share_healthy": 0.8
+    },
+    "feature_groups": {
+      "CD trend": [
+        "z_raw_01",
+        "z_raw_02",
+        "z_raw_05",
+        "mean_raw_5",
+        "mean_raw_20",
+        "slope_raw_20",
+        "shift_age"
+      ],
+      "reference": [
+        "ref_last",
+        "ref_prev_diff",
+        "ref_mean3",
+        "ref_age",
+        "ref_after_shift",
+        "bias_hat_sd",
+        "gap_nm",
+        "z_corr_02"
+      ],
+      "chart outputs": [
+        "cd_q",
+        "ref_q"
+      ]
+    },
+    "sens_policy": "every 10",
+    "sens_lam_cd": [
+      0.1,
+      0.2,
+      0.4
+    ],
+    "sens_lam_ref": [
+      0.2,
+      0.4,
+      1.0
+    ],
+    "sens_tau": [
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "sens_gate": [
+      3,
+      5,
+      10
+    ],
+    "n_sens_drift": 150,
+    "seed_sens_drift": 80000,
+    "seed_sens_stride": 1000,
+    "sens_onset_tag": 23,
+    "n_sens_healthy": 300,
+    "seed_sens_healthy": 90000,
+    "rate_band": 1.6
+  },
+  "monitoring": {
+    "simulator_notebook": "DataSimulator.ipynb",
+    "sample_dir": "synthetic_output",
+    "simulator_defaults_used": {
+      "reference_every_n_runs": 10,
+      "reference_dropout_probability": 0.0,
+      "nominal_cd_nm": 45.35,
+      "process_noise_sd_nm": 0.509,
+      "process_ar1_phi": 0.35,
+      "reference_noise_sd_nm": 0.1028,
+      "reference_standard_cd_nm": 45.0,
+      "process_fault_mode": "none",
+      "process_fault_start_run": 80,
+      "process_ramp_slope_nm_per_run": 0.012,
+      "process_ramp_max_abs_nm": 1.2,
+      "process_step_nm": 1.0,
+      "metrology_fault_mode": "none",
+      "metrology_fault_start_run": 110,
+      "metrology_ramp_slope_nm_per_run": 0.009,
+      "metrology_ramp_max_abs_nm": 0.8,
+      "metrology_step_nm": 0.6
+    },
+    "false_alarm_target": 0.0027,
+    "n_histories": {
+      "fit": 50,
+      "calibration": 1000,
+      "healthy_test": 500,
+      "drift_per_scenario": 150,
+      "runs_per_history": 200
+    },
+    "seeds": {
+      "fit": 1000,
+      "calibration": 2000,
+      "healthy_test": 3000,
+      "drift": 4000,
+      "drift_stride_per_scenario": 1000,
+      "onset_rng_tag": 9
+    },
+    "dense_reference": {
+      "reference_every_n_runs": 1
+    },
+    "onset_range_runs": [
+      50,
+      119
+    ],
+    "ewma_memory": {
+      "lam_cd": 0.2,
+      "lam_ref": 0.4
+    },
+    "policies": [
+      {
+        "label": "every 5",
+        "every": 5,
+        "on_demand": false
+      },
+      {
+        "label": "every 10",
+        "every": 10,
+        "on_demand": false
+      },
+      {
+        "label": "every 20",
+        "every": 20,
+        "on_demand": false
+      },
+      {
+        "label": "every 40",
+        "every": 40,
+        "on_demand": false
+      },
+      {
+        "label": "every 20 + on demand",
+        "every": 20,
+        "on_demand": true
+      },
+      {
+        "label": "every 40 + on demand",
+        "every": 40,
+        "on_demand": true
+      }
+    ],
+    "scenarios": {
+      "process ramp": {
+        "process": [
+          "ramp",
+          0
+        ]
+      },
+      "process step": {
+        "process": [
+          "step",
+          0
+        ]
+      },
+      "metrology ramp": {
+        "metrology": [
+          "ramp",
+          0
+        ]
+      },
+      "metrology step": {
+        "metrology": [
+          "step",
+          0
+        ]
+      },
+      "process then metrology": {
+        "process": [
+          "ramp",
+          0
+        ],
+        "metrology": [
+          "ramp",
+          50
+        ]
+      }
+    },
+    "limits_per_policy": {
+      "every 5": {
+        "L_cd": 24.255752949267684,
+        "L_ref": 10.398785430462569
+      },
+      "every 10": {
+        "L_cd": 24.373260376183655,
+        "L_ref": 10.52562061976237
+      },
+      "every 20": {
+        "L_cd": 24.33505541031057,
+        "L_ref": 10.387257697182143
+      },
+      "every 40": {
+        "L_cd": 24.13699840971186,
+        "L_ref": 10.391550234848586
+      },
+      "every 20 + on demand": {
+        "L_cd": 24.33505541031057,
+        "L_ref": 10.387257697182143
+      },
+      "every 40 + on demand": {
+        "L_cd": 24.13699840971186,
+        "L_ref": 10.391550234848586
+      }
+    },
+    "shewhart_limits": {
+      "policy": "every 10",
+      "L_cd": 10.560117447109592,
+      "L_ref": 10.52562061976237
+    },
+    "baseline": {
+      "a": 45.33024802366513,
+      "b": -0.0030440329047236553,
+      "sd": 0.6032878728359574,
+      "ref_mean": -0.0004236908501970362,
+      "ref_sd": 0.10356477226485979
+    },
+    "model_feature_columns": [
+      "observed_cd_nm",
+      "reference_reading_nm",
+      "reference_error_nm",
+      "reference_available",
+      "wafers_since_pm"
+    ],
+    "ground_truth_columns_scoring_only": [
+      "process_fault_active",
+      "metrology_fault_active",
+      "fault_type"
+    ],
+    "states": [
+      "healthy",
+      "unknown",
+      "process",
+      "metrology",
+      "both"
+    ]
+  },
+  "classifier": {
+    "false_alarm_target": 0.0027,
+    "classes": [
+      "healthy",
+      "process",
+      "metrology",
+      "both"
+    ],
+    "decision": {
+      "tau_cause": 0.6,
+      "gate_quiet_runs": 5,
+      "gate": "a cause is named only if a reference was used since the alarm episode began"
+    },
+    "train_policies": [
+      [
+        5,
+        false
+      ],
+      [
+        10,
+        false
+      ],
+      [
+        40,
+        false
+      ],
+      [
+        40,
+        true
+      ]
+    ],
+    "fault_sizes_nm": {
+      "train": {
+        "step": [
+          0.4,
+          1.2
+        ],
+        "slope": [
+          0.006,
+          0.015
+        ]
+      },
+      "small": {
+        "step": [
+          0.2,
+          0.4
+        ],
+        "slope": [
+          0.003,
+          0.006
+        ]
+      },
+      "large": {
+        "step": [
+          1.2,
+          1.6
+        ],
+        "slope": [
+          0.015,
+          0.02
+        ]
+      }
+    },
+    "ramp_runs": 100,
+    "kinds": [
+      "process step",
+      "process ramp",
+      "metrology step",
+      "metrology ramp",
+      "process then metrology",
+      "metrology then process"
+    ],
+    "n_train_histories": 2400,
+    "train_kind_p": [
+      0.22,
+      0.13,
+      0.13,
+      0.13,
+      0.13,
+      0.13,
+      0.13
+    ],
+    "n_histories": {
+      "fit": 50,
+      "calibration": 1000,
+      "healthy_test": 500,
+      "drift_per_scenario": 150,
+      "validation": 500,
+      "unseen_per_kind": 150,
+      "runs_per_history": 200
+    },
+    "seeds": {
+      "fit": 1000,
+      "calibration": 2000,
+      "healthy_test": 3000,
+      "drift": 4000,
+      "drift_stride_per_scenario": 1000,
+      "onset_rng_tag": 9,
+      "train": 10000,
+      "train_rng_tag": 11,
+      "validation": 20000,
+      "unseen": 40000,
+      "unseen_stride_per_kind": 1000,
+      "unseen_rng_tag": 13
+    },
+    "features": [
+      "z_raw_01",
+      "z_raw_02",
+      "z_raw_05",
+      "mean_raw_5",
+      "mean_raw_20",
+      "slope_raw_20",
+      "z_corr_02",
+      "cd_q",
+      "ref_q",
+      "bias_hat_sd",
+      "ref_last",
+      "ref_prev_diff",
+      "ref_mean3",
+      "ref_age",
+      "gap_nm",
+      "shift_age",
+      "ref_after_shift"
+    ],
+    "features_cd_only": [
+      "z_raw_01",
+      "z_raw_02",
+      "z_raw_05",
+      "mean_raw_5",
+      "mean_raw_20",
+      "slope_raw_20",
+      "shift_age"
+    ],
+    "excluded_on_purpose": [
+      "run_id",
+      "run",
+      "scenario_name",
+      "n_refs",
+      "n_references",
+      "process_fault_active",
+      "metrology_fault_active",
+      "fault_type",
+      "true_cd_nm",
+      "onset"
+    ],
+    "shift_z": 1.5,
+    "model": {
+      "type": "HistGradientBoostingClassifier",
+      "settings": {
+        "max_iter": 200,
+        "learning_rate": 0.1,
+        "random_state": 0
+      },
+      "models": [
+        "all features",
+        "CD only (no reference)"
+      ]
+    },
+    "alarm_threshold_per_policy": {
+      "all features": {
+        "every 5": 0.9282828133648812,
+        "every 10": 0.926660116707372,
+        "every 20": 0.9417991825898523,
+        "every 40": 0.9530612174233024,
+        "every 20 + on demand": 0.9344799402091113,
+        "every 40 + on demand": 0.9500887065101568
+      },
+      "CD only (no reference)": {
+        "every 5": 0.9362576863132872,
+        "every 10": 0.9362576863132872,
+        "every 20": 0.9362576863132872,
+        "every 40": 0.9362576863132872,
+        "every 20 + on demand": 0.9362576863132872,
+        "every 40 + on demand": 0.9362576863132872
+      }
+    },
+    "monitor_limits_per_policy": {
+      "every 5": {
+        "L_cd": 24.255752949267684,
+        "L_ref": 10.398785430462569
+      },
+      "every 10": {
+        "L_cd": 24.373260376183655,
+        "L_ref": 10.52562061976237
+      },
+      "every 20": {
+        "L_cd": 24.33505541031057,
+        "L_ref": 10.387257697182143
+      },
+      "every 40": {
+        "L_cd": 24.13699840971186,
+        "L_ref": 10.391550234848586
+      },
+      "every 20 + on demand": {
+        "L_cd": 24.33505541031057,
+        "L_ref": 10.387257697182143
+      },
+      "every 40 + on demand": {
+        "L_cd": 24.13699840971186,
+        "L_ref": 10.391550234848586
+      }
+    },
+    "policies": [
+      {
+        "label": "every 5",
+        "every": 5,
+        "on_demand": false
+      },
+      {
+        "label": "every 10",
+        "every": 10,
+        "on_demand": false
+      },
+      {
+        "label": "every 20",
+        "every": 20,
+        "on_demand": false
+      },
+      {
+        "label": "every 40",
+        "every": 40,
+        "on_demand": false
+      },
+      {
+        "label": "every 20 + on demand",
+        "every": 20,
+        "on_demand": true
+      },
+      {
+        "label": "every 40 + on demand",
+        "every": 40,
+        "on_demand": true
+      }
+    ],
+    "scenarios": {
+      "process ramp": {
+        "process": [
+          "ramp",
+          0
+        ]
+      },
+      "process step": {
+        "process": [
+          "step",
+          0
+        ]
+      },
+      "metrology ramp": {
+        "metrology": [
+          "ramp",
+          0
+        ]
+      },
+      "metrology step": {
+        "metrology": [
+          "step",
+          0
+        ]
+      },
+      "process then metrology": {
+        "process": [
+          "ramp",
+          0
+        ],
+        "metrology": [
+          "ramp",
+          50
+        ]
+      }
+    }
+  },
+  "kalman": {
+    "false_alarm_target": 0.0027,
+    "gate_quiet_runs": 5,
+    "noise_model": {
+      "var_total": 0.35959985819958895,
+      "rho1": 0.4527199223871965,
+      "rho2": 0.23773747599585013,
+      "phi": 0.5251314648188181,
+      "var_c": 0.3100138361557399,
+      "var_w": 0.04958602204384904
+    },
+    "reference_error_sd": 0.10356477226485979,
+    "noise_model_settings": {
+      "phi_range": [
+        0.05,
+        0.95
+      ],
+      "var_c_cap": 0.95
+    },
+    "tuning": {
+      "q_grid": [
+        1e-05,
+        0.0001,
+        0.001,
+        0.01
+      ],
+      "policy": "every 10",
+      "n_calibration_histories": 300,
+      "n_validation_per_scenario": 60,
+      "rule": "highest mean (over the 5 scenarios) share of post-onset runs labelled correctly; ties keep the first grid point",
+      "scores": {
+        "2-state": 0.6290094138581487,
+        "3-state": 0.628991800231177
+      }
+    },
+    "chosen_q": {
+      "2-state": {
+        "q_d": 0.001,
+        "q_m": 0.0001
+      },
+      "3-state": {
+        "q_d": 0.001,
+        "q_m": 0.0001
+      }
+    },
+    "limits_per_policy": {
+      "every 5": {
+        "2-state": {
+          "s": 13.723323872959813,
+          "m": 4.997143469850422,
+          "d": 12.774395106503764
+        },
+        "3-state": {
+          "s": 5.041380117166142,
+          "m": 4.943565647568343,
+          "d": 4.874853734652748
+        }
+      },
+      "every 10": {
+        "2-state": {
+          "s": 13.581684738132891,
+          "m": 5.207438889956937,
+          "d": 12.763220230718636
+        },
+        "3-state": {
+          "s": 4.987635856235763,
+          "m": 5.142351955858287,
+          "d": 4.953553439466408
+        }
+      },
+      "every 20": {
+        "2-state": {
+          "s": 13.661775717881133,
+          "m": 4.608870265739899,
+          "d": 11.90526583922194
+        },
+        "3-state": {
+          "s": 5.020356441979037,
+          "m": 4.516495474262245,
+          "d": 4.825994432751887
+        }
+      },
+      "every 40": {
+        "2-state": {
+          "s": 13.672095855035911,
+          "m": 4.407456027874149,
+          "d": 10.982938837010726
+        },
+        "3-state": {
+          "s": 5.040921575558698,
+          "m": 4.334339340864019,
+          "d": 4.591074249820886
+        }
+      },
+      "every 20 + on demand": {
+        "2-state": {
+          "s": 13.661775717881133,
+          "m": 4.608870265739899,
+          "d": 11.90526583922194
+        },
+        "3-state": {
+          "s": 5.020356441979037,
+          "m": 4.516495474262245,
+          "d": 4.825994432751887
+        }
+      },
+      "every 40 + on demand": {
+        "2-state": {
+          "s": 13.672095855035911,
+          "m": 4.407456027874149,
+          "d": 10.982938837010726
+        },
+        "3-state": {
+          "s": 5.040921575558698,
+          "m": 4.334339340864019,
+          "d": 4.591074249820886
+        }
+      }
+    },
+    "seeds": {
+      "fit": 1000,
+      "calibration": 2000,
+      "healthy_test": 3000,
+      "drift": 4000,
+      "drift_stride_per_scenario": 1000,
+      "onset_rng_tag": 9,
+      "validation": 70000,
+      "validation_stride_per_scenario": 1000,
+      "validation_onset_rng_tag": 19
+    },
+    "n_histories": {
+      "fit": 50,
+      "calibration": 1000,
+      "healthy_test": 500,
+      "drift_per_scenario": 150,
+      "validation_per_scenario": 60,
+      "runs_per_history": 200
+    },
+    "policies": [
+      {
+        "label": "every 5",
+        "every": 5,
+        "on_demand": false
+      },
+      {
+        "label": "every 10",
+        "every": 10,
+        "on_demand": false
+      },
+      {
+        "label": "every 20",
+        "every": 20,
+        "on_demand": false
+      },
+      {
+        "label": "every 40",
+        "every": 40,
+        "on_demand": false
+      },
+      {
+        "label": "every 20 + on demand",
+        "every": 20,
+        "on_demand": true
+      },
+      {
+        "label": "every 40 + on demand",
+        "every": 40,
+        "on_demand": true
+      }
+    ],
+    "scenarios": {
+      "process ramp": {
+        "process": [
+          "ramp",
+          0
+        ]
+      },
+      "process step": {
+        "process": [
+          "step",
+          0
+        ]
+      },
+      "metrology ramp": {
+        "metrology": [
+          "ramp",
+          0
+        ]
+      },
+      "metrology step": {
+        "metrology": [
+          "step",
+          0
+        ]
+      },
+      "process then metrology": {
+        "process": [
+          "ramp",
+          0
+        ],
+        "metrology": [
+          "ramp",
+          50
+        ]
+      }
+    }
+  },
+  "scheduling": {
+    "false_alarm_target": 0.0027,
+    "gate_quiet_runs": 5,
+    "fixed_intervals": [
+      5,
+      10,
+      15,
+      20,
+      30,
+      40,
+      60,
+      80,
+      200
+    ],
+    "on_demand_bases": [
+      40,
+      80,
+      200
+    ],
+    "warning": {
+      "quantiles": [
+        0.99,
+        0.95,
+        0.9
+      ],
+      "gap_runs": 10,
+      "levels_on_z_s": {
+        "every 40 + warning 99%": 8.65909028358024,
+        "every 40 + warning 95%": 4.976133152637991,
+        "every 40 + warning 90%": 3.439105569849437,
+        "every 80 + warning 99%": 8.690927694787263,
+        "every 80 + warning 95%": 4.978347861493799,
+        "every 80 + warning 90%": 3.444637478708876,
+        "every 200 + warning 99%": 8.728289948534222,
+        "every 200 + warning 95%": 4.994848672310143,
+        "every 200 + warning 90%": 3.4502413698228285
+      },
+      "note": "warning policies also keep the on-demand rule; calibrated under the policy with alarms off"
+    },
+    "kalman": {
+      "q_d": 0.001,
+      "q_m": 0.0001,
+      "noise_model": {
+        "var_total": 0.35959985819958895,
+        "rho1": 0.4527199223871965,
+        "rho2": 0.23773747599585013,
+        "phi": 0.5251314648188181,
+        "var_c": 0.3100138361557399,
+        "var_w": 0.04958602204384904
+      },
+      "reference_error_sd": 0.10356477226485979,
+      "z_m_limit_calibrated_on_its_own": {
+        "5": 4.997143469850422,
+        "10": 5.207438889956937,
+        "15": 4.517988788665704,
+        "20": 4.608870265739899,
+        "30": 3.6887216426893104,
+        "40": 4.407456027874149,
+        "60": 3.460393043581469,
+        "80": 3.8711194490698446,
+        "200": 0.8203631536335151
+      },
+      "z_m_borrow": {
+        "from_every": 40,
+        "for_every_at_least": 80
+      },
+      "limits_per_policy": {
+        "every 5": {
+          "s": 13.723323872959813,
+          "m": 4.997143469850422,
+          "d": 12.774395106503764
+        },
+        "every 10": {
+          "s": 13.581684738132891,
+          "m": 5.207438889956937,
+          "d": 12.763220230718636
+        },
+        "every 15": {
+          "s": 13.77796820876052,
+          "m": 4.517988788665704,
+          "d": 11.968502771940647
+        },
+        "every 20": {
+          "s": 13.661775717881133,
+          "m": 4.608870265739899,
+          "d": 11.90526583922194
+        },
+        "every 30": {
+          "s": 13.628488813816947,
+          "m": 3.6887216426893104,
+          "d": 11.314446681078449
+        },
+        "every 40": {
+          "s": 13.672095855035911,
+          "m": 4.407456027874149,
+          "d": 10.982938837010726
+        },
+        "every 60": {
+          "s": 13.626116952649536,
+          "m": 3.460393043581469,
+          "d": 10.648274861026813
+        },
+        "every 80": {
+          "s": 13.66487371915557,
+          "m": 4.407456027874149,
+          "d": 10.598919794622105
+        },
+        "every 200": {
+          "s": 13.685417414629745,
+          "m": 4.407456027874149,
+          "d": 8.761694968464292
+        },
+        "every 40 + on demand": {
+          "s": 13.672095855035911,
+          "m": 4.407456027874149,
+          "d": 10.982938837010726
+        },
+        "every 40 + warning 99%": {
+          "s": 13.642036322737361,
+          "m": 4.337801033075359,
+          "d": 11.86192514573607
+        },
+        "every 40 + warning 95%": {
+          "s": 13.724065433021844,
+          "m": 4.694168656567058,
+          "d": 12.172539988433732
+        },
+        "every 40 + warning 90%": {
+          "s": 13.695764993383698,
+          "m": 4.379557361825942,
+          "d": 12.048223041388868
+        },
+        "every 80 + on demand": {
+          "s": 13.66487371915557,
+          "m": 4.407456027874149,
+          "d": 10.598919794622105
+        },
+        "every 80 + warning 99%": {
+          "s": 13.597818712864507,
+          "m": 3.7446012051183426,
+          "d": 11.81377745129444
+        },
+        "every 80 + warning 95%": {
+          "s": 13.689514721099432,
+          "m": 4.204847465387582,
+          "d": 12.018829982195387
+        },
+        "every 80 + warning 90%": {
+          "s": 13.619923221702766,
+          "m": 4.095385952307264,
+          "d": 12.062929556022848
+        },
+        "every 200 + on demand": {
+          "s": 13.685417414629745,
+          "m": 4.407456027874149,
+          "d": 8.761694968464292
+        },
+        "every 200 + warning 99%": {
+          "s": 13.611204807283015,
+          "m": 2.242312508732723,
+          "d": 11.323547417446262
+        },
+        "every 200 + warning 95%": {
+          "s": 13.66166781212747,
+          "m": 3.226351555140257,
+          "d": 12.023678057554127
+        },
+        "every 200 + warning 90%": {
+          "s": 13.569792488543381,
+          "m": 3.786480488811868,
+          "d": 12.21613226914752
+        }
+      }
+    },
+    "rule_baseline": {
+      "L_cd": {
+        "5": 24.255752949267684,
+        "10": 24.373260376183655,
+        "15": 24.137608210235097,
+        "20": 24.33505541031057,
+        "30": 24.33031232044402,
+        "40": 24.13699840971186,
+        "60": 24.144511057744875,
+        "80": 23.828935547486825,
+        "200": 23.52173041301126
+      },
+      "L_ref_used": {
+        "5": 10.398785430462569,
+        "10": 10.52562061976237,
+        "15": 9.349653289449172,
+        "20": 10.387257697182143,
+        "30": 9.107590149198597,
+        "40": 10.391550234848586,
+        "60": 8.719009256815326,
+        "80": 10.391550234848586,
+        "200": 10.391550234848586
+      },
+      "L_ref_calibrated_on_its_own": {
+        "5": 10.398785430462569,
+        "10": 10.52562061976237,
+        "15": 9.349653289449172,
+        "20": 10.387257697182143,
+        "30": 9.107590149198597,
+        "40": 10.391550234848586,
+        "60": 8.719009256815326,
+        "80": 10.434274463981257,
+        "200": 1.2796803828194534
+      },
+      "ref_limit_borrow": {
+        "from_every": 40,
+        "for_every_at_least": 80
+      }
+    },
+    "classifier": {
+      "settings": {
+        "n_train": 2400,
+        "train_rng_tag": 11,
+        "seed_train": 10000,
+        "n_val": 500,
+        "seed_val": 20000,
+        "train_kind_p": [
+          0.22,
+          0.13,
+          0.13,
+          0.13,
+          0.13,
+          0.13,
+          0.13
+        ],
+        "model": {
+          "max_iter": 200,
+          "learning_rate": 0.1,
+          "random_state": 0
+        }
+      },
+      "alarm_threshold_per_policy": {
+        "every 5": 0.9282828133648812,
+        "every 10": 0.926660116707372,
+        "every 15": 0.9377696373616841,
+        "every 20": 0.9417991825898523,
+        "every 30": 0.9386834463091241,
+        "every 40": 0.9530612174233024,
+        "every 60": 0.9468182421917183,
+        "every 80": 0.9190322324879119,
+        "every 200": 0.003442269595555677,
+        "every 40 + on demand": 0.9500887065101568,
+        "every 80 + on demand": 0.9315579792457931,
+        "every 200 + on demand": 0.648438402229538
+      },
+      "n_trees_per_class": 200
+    },
+    "bootstrap": {
+      "n_resamples": 2000,
+      "seed": 0
+    },
+    "cost_illustration": {
+      "assumed": true,
+      "reference": 1.0,
+      "false_alarm_history": 20.0,
+      "fault_cost_per_run": [
+        0.5,
+        2.0,
+        10.0
+      ],
+      "share_healthy": 0.8,
+      "note": "assumed numbers, an illustration only"
+    },
+    "seeds": {
+      "fit": 1000,
+      "calibration": 2000,
+      "healthy_test": 3000,
+      "drift": 4000,
+      "drift_stride_per_scenario": 1000,
+      "onset_rng_tag": 9,
+      "classifier_train": 10000,
+      "classifier_train_rng_tag": 11,
+      "classifier_validation": 20000
+    },
+    "n_histories": {
+      "fit": 50,
+      "calibration": 1000,
+      "healthy_test": 500,
+      "drift_per_scenario": 150,
+      "classifier_train": 2400,
+      "classifier_validation": 500,
+      "runs_per_history": 200
+    },
+    "scenarios": {
+      "process ramp": {
+        "process": [
+          "ramp",
+          0
+        ]
+      },
+      "process step": {
+        "process": [
+          "step",
+          0
+        ]
+      },
+      "metrology ramp": {
+        "metrology": [
+          "ramp",
+          0
+        ]
+      },
+      "metrology step": {
+        "metrology": [
+          "step",
+          0
+        ]
+      },
+      "process then metrology": {
+        "process": [
+          "ramp",
+          0
+        ],
+        "metrology": [
+          "ramp",
+          50
+        ]
+      }
+    },
+    "single_fault_scenarios_averaged": [
+      "process ramp",
+      "process step",
+      "metrology ramp",
+      "metrology step"
+    ]
+  },
+  "ablation": {
+    "false_alarm_target": 0.0027,
+    "far_sweep": [
+      0.001,
+      0.0027,
+      0.01
+    ],
+    "policies": [
+      [
+        "every 10",
+        10,
+        false
+      ],
+      [
+        "every 40 + on demand",
+        40,
+        true
+      ]
+    ],
+    "single_scenarios": [
+      "process step",
+      "process ramp",
+      "metrology step",
+      "metrology ramp"
+    ],
+    "kalman_q": {
+      "q_d": 0.001,
+      "q_m": 0.0001,
+      "source": "chosen by the tuning in section 7 (2-state)"
+    },
+    "classifier": {
+      "tau_cause": 0.6,
+      "gate_quiet_runs": 5,
+      "model": {
+        "max_iter": 200,
+        "learning_rate": 0.1,
+        "random_state": 0
+      },
+      "n_train_histories": 2400
+    },
+    "feature_groups": {
+      "CD trend": [
+        "z_raw_01",
+        "z_raw_02",
+        "z_raw_05",
+        "mean_raw_5",
+        "mean_raw_20",
+        "slope_raw_20",
+        "shift_age"
+      ],
+      "reference": [
+        "ref_last",
+        "ref_prev_diff",
+        "ref_mean3",
+        "ref_age",
+        "ref_after_shift",
+        "bias_hat_sd",
+        "gap_nm",
+        "z_corr_02"
+      ],
+      "chart outputs": [
+        "cd_q",
+        "ref_q"
+      ]
+    },
+    "sensitivity": {
+      "policy": "every 10",
+      "rule_lam_cd": [
+        0.1,
+        0.2,
+        0.4
+      ],
+      "rule_lam_ref": [
+        0.2,
+        0.4,
+        1.0
+      ],
+      "cause_threshold": [
+        0.5,
+        0.6,
+        0.7,
+        0.8
+      ],
+      "gate_runs": [
+        3,
+        5,
+        10
+      ],
+      "defaults": {
+        "lam_cd": 0.2,
+        "lam_ref": 0.4,
+        "cause_threshold": 0.6,
+        "gate_runs": 5
+      },
+      "n_validation_drift_per_scenario": 150,
+      "n_validation_healthy": 300,
+      "tuning": "none: the defaults stay the defaults"
+    },
+    "tuned_rule": {
+      "lam_cd": 0.1,
+      "lam_ref": 0.4,
+      "criterion": "highest mean share correct over the four single-fault scenarios",
+      "selected_from": "the rule rows of ablation_sensitivity.csv (validation histories, policy every 10), never the test histories",
+      "default": {
+        "lam_cd": 0.2,
+        "lam_ref": 0.4
+      },
+      "policies": [
+        "every 5",
+        "every 10",
+        "every 20",
+        "every 40",
+        "every 20 + on demand",
+        "every 40 + on demand"
+      ]
+    },
+    "unseen_sizes": {
+      "sizes": [
+        "small",
+        "large"
+      ],
+      "ranges_nm": {
+        "small": {
+          "step": [
+            0.2,
+            0.4
+          ],
+          "slope": [
+            0.003,
+            0.006
+          ]
+        },
+        "large": {
+          "step": [
+            1.2,
+            1.6
+          ],
+          "slope": [
+            0.015,
+            0.02
+          ]
+        }
+      },
+      "n_per_scenario": 150
+    },
+    "n_histories": {
+      "fit": 50,
+      "calibration": 1000,
+      "healthy_test": 500,
+      "drift_per_scenario": 150,
+      "classifier_validation": 500,
+      "runs_per_history": 200
+    },
+    "seeds": {
+      "fit": 1000,
+      "calibration": 2000,
+      "healthy_test": 3000,
+      "drift": 4000,
+      "drift_stride_per_scenario": 1000,
+      "onset_rng_tag": 9,
+      "train": 10000,
+      "train_rng_tag": 11,
+      "classifier_validation": 20000,
+      "unseen": 40000,
+      "unseen_stride_per_kind": 1000,
+      "unseen_rng_tag": 13,
+      "sensitivity_drift": 80000,
+      "sensitivity_stride": 1000,
+      "sensitivity_onset_rng_tag": 23,
+      "sensitivity_healthy": 90000
+    }
+  },
+  "outputs": [
+    "ablation_far_sweep.csv",
+    "ablation_feature_groups.csv",
+    "ablation_sensitivity.csv",
+    "ablation_tuned_rule.csv",
+    "ablation_unseen_sizes.csv",
+    "classifier_diagnosis.csv",
+    "classifier_healthy_test.csv",
+    "classifier_shortcut_probe.csv",
+    "classifier_unseen_sizes.csv",
+    "confusion_every10.csv",
+    "kalman_diagnosis.csv",
+    "kalman_healthy_test.csv",
+    "kalman_tuning_grid.csv",
+    "monitoring_diagnosis.csv",
+    "monitoring_healthy_test.csv",
+    "monitoring_shewhart_vs_ewma.csv",
+    "scheduling_cost_illustration.csv",
+    "scheduling_matched_budget.csv",
+    "scheduling_results.csv",
+    "summary_comparison.csv",
+    "manifest.json"
+  ]
+}

@@ -1,0 +1,5 @@
+scenario,noise_sd_nm,bias_at_3sd_nm,metrology_step_nm,step_over_bias_at_3sd,step_above_3sd
+"Gauge B, one tool (repeatability only; simulator default)",0.102785,0.308355,0.6,1.945809,True
+"Gauge B, across tools (gauge R&R)",0.11071,0.33213,0.6,1.80652,True
+"Gauge A, one tool (repeatability only)",0.226539,0.679618,0.6,0.882849,False
+"Gauge A, across tools (gauge R&R)",0.303437,0.910312,0.6,0.659115,False

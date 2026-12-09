@@ -1,0 +1,15 @@
+study,component,sd_nm,variance_nm2,pct_of_total_variance
+Gauge A,repeatability,0.226539,0.05132,10.718247
+Gauge A,tool,0.201877,0.040754,8.511561
+Gauge A,interaction,0.0,0.0,0.0
+Gauge A,reproducibility,0.201877,0.040754,8.511561
+Gauge A,gauge_rr,0.303437,0.092074,19.229808
+Gauge A,part,0.621881,0.386736,80.770192
+Gauge A,total,0.691961,0.47881,100.0
+Gauge B,repeatability,0.102785,0.010565,36.163346
+Gauge B,tool,0.038431,0.001477,5.055552
+Gauge B,interaction,0.014664,0.000215,0.736083
+Gauge B,reproducibility,0.041134,0.001692,5.791635
+Gauge B,gauge_rr,0.11071,0.012257,41.95498
+Gauge B,part,0.13022,0.016957,58.04502
+Gauge B,total,0.170921,0.029214,100.0

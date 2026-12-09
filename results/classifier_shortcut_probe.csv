@@ -1,0 +1,5 @@
+model,gate,alarmed runs,unknown share,causes named,share right
+all features,without gate,1593,0.16509730069052098,1330,0.5661654135338345
+all features,with gate,1593,0.9830508474576272,27,0.0
+CD only (no reference),without gate,1643,0.9799147900182593,33,0.8181818181818182
+CD only (no reference),with gate,1643,1.0,0,

@@ -1,0 +1,49 @@
+sizes,policy,scenario,method,p_detect,median_delay_detect,p_ever_correct,median_delay_correct,p_first_call_correct,mean_frac_correct
+small,every 10,process step,rule baseline,0.37333333333333335,inf,0.16666666666666666,inf,0.16666666666666666,0.0028001255245521488
+small,every 10,process step,classifier,0.5666666666666667,106.5,0.35333333333333333,inf,0.3466666666666667,0.032699198152058045
+small,every 10,process step,Kalman 2-state,0.6066666666666667,100.0,0.4,inf,0.3933333333333333,0.04626346809934314
+small,every 10,process ramp,rule baseline,0.41333333333333333,inf,0.18,inf,0.18,0.003504130646918242
+small,every 10,process ramp,classifier,0.54,123.5,0.3933333333333333,inf,0.3933333333333333,0.03004928347711249
+small,every 10,process ramp,Kalman 2-state,0.6066666666666667,118.0,0.4666666666666667,inf,0.4666666666666667,0.035632034431615146
+small,every 10,metrology step,rule baseline,1.0,15.0,1.0,16.0,0.9666666666666667,0.8076186859357886
+small,every 10,metrology step,classifier,1.0,12.0,1.0,14.0,0.9466666666666667,0.7517693256669059
+small,every 10,metrology step,Kalman 2-state,1.0,14.0,1.0,15.0,0.9933333333333333,0.8255613069556067
+small,every 10,metrology ramp,rule baseline,1.0,52.0,1.0,52.5,0.9933333333333333,0.505729739327351
+small,every 10,metrology ramp,classifier,1.0,52.5,1.0,55.0,0.9733333333333334,0.46015018742884933
+small,every 10,metrology ramp,Kalman 2-state,1.0,50.0,1.0,51.0,0.98,0.5194414830534609
+small,every 40 + on demand,process step,rule baseline,0.38,inf,0.26,inf,0.26,0.008615011881958278
+small,every 40 + on demand,process step,classifier,0.6266666666666667,91.0,0.29333333333333333,inf,0.2866666666666667,0.028914945130981192
+small,every 40 + on demand,process step,Kalman 2-state,0.5866666666666667,103.5,0.52,128.0,0.5066666666666667,0.06862720707451495
+small,every 40 + on demand,process ramp,rule baseline,0.42,inf,0.2866666666666667,inf,0.2866666666666667,0.008116227398224993
+small,every 40 + on demand,process ramp,classifier,0.5933333333333334,105.0,0.3333333333333333,inf,0.32,0.023816226645843437
+small,every 40 + on demand,process ramp,Kalman 2-state,0.5933333333333334,119.0,0.5133333333333333,136.0,0.5,0.053259361051917496
+small,every 40 + on demand,metrology step,rule baseline,0.9133333333333333,53.0,0.9066666666666666,56.5,0.8333333333333334,0.4786211004399752
+small,every 40 + on demand,metrology step,classifier,0.9666666666666667,30.5,0.8733333333333333,57.5,0.8066666666666666,0.3800355054755726
+small,every 40 + on demand,metrology step,Kalman 2-state,0.9866666666666667,32.0,0.9866666666666667,33.0,0.9866666666666667,0.5623445874488635
+small,every 40 + on demand,metrology ramp,rule baseline,0.9,88.0,0.9,90.0,0.82,0.2272393740604441
+small,every 40 + on demand,metrology ramp,classifier,0.92,72.5,0.86,94.0,0.7866666666666666,0.18015679162058287
+small,every 40 + on demand,metrology ramp,Kalman 2-state,0.9733333333333334,72.5,0.9733333333333334,73.0,0.9266666666666666,0.28531006597804387
+large,every 10,process step,rule baseline,1.0,5.0,1.0,11.0,1.0,0.7127318250226823
+large,every 10,process step,classifier,1.0,6.0,1.0,12.0,0.9866666666666667,0.8544988268162793
+large,every 10,process step,Kalman 2-state,1.0,7.5,1.0,13.0,0.96,0.8732529400756078
+large,every 10,process ramp,rule baseline,1.0,49.0,1.0,60.5,1.0,0.34266130357543534
+large,every 10,process ramp,classifier,1.0,45.0,1.0,51.0,1.0,0.5048244483952222
+large,every 10,process ramp,Kalman 2-state,1.0,44.5,1.0,51.0,0.9933333333333333,0.530548531927243
+large,every 10,metrology step,rule baseline,1.0,3.0,1.0,7.0,0.5266666666666666,0.9058367982558889
+large,every 10,metrology step,classifier,1.0,4.0,1.0,5.0,0.8733333333333333,0.8175837050048511
+large,every 10,metrology step,Kalman 2-state,1.0,4.0,1.0,5.0,0.9533333333333334,0.8312883313872874
+large,every 10,metrology ramp,rule baseline,1.0,23.0,1.0,23.0,0.9933333333333333,0.7923214778437314
+large,every 10,metrology ramp,classifier,1.0,22.0,1.0,24.0,0.9733333333333334,0.694241086177276
+large,every 10,metrology ramp,Kalman 2-state,1.0,23.0,1.0,23.0,1.0,0.7412036805637838
+large,every 40 + on demand,process step,rule baseline,1.0,4.5,1.0,6.0,1.0,0.8172016290902604
+large,every 40 + on demand,process step,classifier,1.0,7.0,1.0,11.0,0.9866666666666667,0.7929367197036647
+large,every 40 + on demand,process step,Kalman 2-state,1.0,8.0,1.0,9.0,0.9666666666666667,0.9051711338089029
+large,every 40 + on demand,process ramp,rule baseline,1.0,49.0,1.0,53.0,1.0,0.4152851051619836
+large,every 40 + on demand,process ramp,classifier,1.0,44.0,1.0,51.0,1.0,0.47858850586134055
+large,every 40 + on demand,process ramp,Kalman 2-state,1.0,45.0,1.0,46.0,0.9933333333333333,0.5675163181704107
+large,every 40 + on demand,metrology step,rule baseline,1.0,4.0,1.0,8.0,0.29333333333333333,0.8404956294425562
+large,every 40 + on demand,metrology step,classifier,1.0,4.0,1.0,5.0,0.9666666666666667,0.6380200106259679
+large,every 40 + on demand,metrology step,Kalman 2-state,1.0,6.0,1.0,7.0,0.98,0.6658650083508877
+large,every 40 + on demand,metrology ramp,rule baseline,1.0,41.0,1.0,42.5,0.7866666666666666,0.4795763432520161
+large,every 40 + on demand,metrology ramp,classifier,1.0,32.0,1.0,41.0,0.9466666666666667,0.4452087744786674
+large,every 40 + on demand,metrology ramp,Kalman 2-state,1.0,33.0,1.0,33.0,1.0,0.3778838059857917

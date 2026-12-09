@@ -1,0 +1,7 @@
+study,tool,n,mean_diff_nm,p,bonferroni_p
+Gauge A,Tool 1,10,0.0136,0.906353,1.0
+Gauge A,Tool 2,10,-0.03484,0.719501,1.0
+Gauge A,Tool 3,10,0.01203,0.916907,1.0
+Gauge B,Tool 1,10,0.09166,0.005127,0.030761
+Gauge B,Tool 2,10,-0.05136,0.306036,1.0
+Gauge B,Tool 3,10,-0.05704,0.291618,1.0
