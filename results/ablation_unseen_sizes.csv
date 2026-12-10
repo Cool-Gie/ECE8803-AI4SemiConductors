@@ -39,7 +39,7 @@ large,every 40 + on demand,process step,rule baseline,1.0,4.5,1.0,6.0,1.0,0.8172
 large,every 40 + on demand,process step,classifier,1.0,7.0,1.0,11.0,0.9866666666666667,0.7929367197036647
 large,every 40 + on demand,process step,Kalman 2-state,1.0,8.0,1.0,9.0,0.9666666666666667,0.9051711338089029
 large,every 40 + on demand,process ramp,rule baseline,1.0,49.0,1.0,53.0,1.0,0.4152851051619836
-large,every 40 + on demand,process ramp,classifier,1.0,44.0,1.0,51.0,1.0,0.47858850586134055
+large,every 40 + on demand,process ramp,classifier,1.0,44.0,1.0,51.0,1.0,0.4786348021576368
 large,every 40 + on demand,process ramp,Kalman 2-state,1.0,45.0,1.0,46.0,0.9933333333333333,0.5675163181704107
 large,every 40 + on demand,metrology step,rule baseline,1.0,4.0,1.0,8.0,0.29333333333333333,0.8404956294425562
 large,every 40 + on demand,metrology step,classifier,1.0,4.0,1.0,5.0,0.9666666666666667,0.6380200106259679
