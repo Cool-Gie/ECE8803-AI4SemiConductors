@@ -39,3 +39,7 @@ python app.py          # then open http://127.0.0.1:7860
 ```
 
 Startup takes about 20 s (it fits the methods on the notebook's own seeds); each run then takes under a second. `python test_app.py` checks the demo against the saved results. Deployment steps: `DEPLOY_DEMO.md`. Simulator only, additive faults, preliminary results.
+
+## Acknowledgements
+
+Please note that the use of AI tools were used in the development of this repository and project outlines.
