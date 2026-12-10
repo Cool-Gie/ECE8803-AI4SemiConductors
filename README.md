@@ -23,5 +23,15 @@ Performance is evaluated using detection delay, false-alarm rate, and classifica
 
 Install the project dependencies from the repository root:
 
-```bash
+`DriftDiagnosis.ipynb` reads the simulator directly from `DataSimulator.ipynb`, so the two must sit in the same folder. It needs scikit-learn 1.0 or newer; its first cell checks the installed versions. Open it and run all cells. `QUICK = True` in the setup cell gives a short check run in under a minute (results go to `results_quick/` and are not the reported numbers).
+
+## Demo
+
+An interactive demo of `DriftDiagnosis.ipynb`: pick a scenario, fault size, onset, reference policy and seed, and see how the default rule, tuned rule, classifier and Kalman filter diagnose one simulated 200-run history.
+
+```
 pip install -r requirements.txt
+python app.py          # then open http://127.0.0.1:7860
+```
+
+Startup takes about 20 s (it fits the methods on the notebook's own seeds); each run then takes under a second. `python test_app.py` checks the demo against the saved results. Deployment steps: `DEPLOY_DEMO.md`. Simulator only, additive faults, preliminary results.

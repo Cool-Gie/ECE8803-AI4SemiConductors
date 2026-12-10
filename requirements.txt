@@ -14,4 +14,5 @@ matplotlib>=3.4    # tested 3.11.2
 scikit-learn>=1.0  # tested 1.4.2 (DriftDiagnosis), 1.9.1 (FaultClassifier)
 seaborn            # used by DataAnalysis.ipynb
 cloudpickle        # used by DriftDiagnosis and RobustnessEval
+gradio>=6.33.0     # tested 6.33.0 (app.py demo only; the notebooks do not need it)
 jupyter
