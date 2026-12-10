@@ -1,16 +1,18 @@
 # Python packages for the project notebooks.
 # Install from the repo root with:  pip install -r requirements.txt
 #
-# The saved results in GaugeStudy, StatisticalMonitoring and FaultClassifier were
-# produced with Python 3.13 and the "tested" versions noted below.
+# Saved results in GaugeStudy, StatisticalMonitoring and FaultClassifier were
+# produced with Python 3.13. DriftDiagnosis was rerun with Python 3.12 and
+# scikit-learn 1.4.2.
 # GaugeStudy and StatisticalMonitoring also gave the same results with the lower
 # bounds listed (an Anaconda install from 2021). FaultClassifier needs
-# scikit-learn 1.0 or newer and has only been run with the tested versions.
+# scikit-learn 1.0 or newer and was tested with scikit-learn 1.9.1.
 numpy>=1.20        # tested 2.5.4
 pandas>=1.3        # tested 3.1.1
 scipy>=1.7         # tested 1.18.1
 matplotlib>=3.4    # tested 3.11.2
-scikit-learn>=1.0  # tested 1.9.1 (FaultClassifier only)
+scikit-learn>=1.0  # tested 1.4.2 (DriftDiagnosis), 1.9.1 (FaultClassifier)
 seaborn            # used by DataAnalysis.ipynb
-jupyter
+cloudpickle        # used by DriftDiagnosis and RobustnessEval
 gradio>=6.33.0     # tested 6.33.0 (app.py demo only; the notebooks do not need it)
+jupyter
