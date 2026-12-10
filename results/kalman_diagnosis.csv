@@ -1,121 +1,121 @@
 scenario,policy,every,on_demand,method,source,n_histories,p_detect,median_delay_detect,p_ever_correct,median_delay_correct,p_first_call_correct,mean_frac_correct,refs_per_history
 process ramp,every 5,5,False,rule baseline,section 5 (rule baseline),150,1.0,62.0,0.98,68.0,0.98,0.19528976190898506,40.0
-process ramp,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,58.0,0.9933333333333333,63.0,0.98,0.399838119371769,
+process ramp,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,58.0,0.9933333333333333,62.0,0.9733333333333334,0.4028540510124413,
 process ramp,every 5,5,False,Kalman 2-state,section 7,150,1.0,56.5,1.0,61.0,0.98,0.4407964755526804,40.0
 process ramp,every 5,5,False,Kalman 3-state,section 7,150,1.0,57.0,1.0,60.0,0.9933333333333333,0.4560746294397768,40.0
 process ramp,every 10,10,False,rule baseline,section 5 (rule baseline),150,0.9933333333333333,62.0,0.9466666666666667,74.0,0.9266666666666666,0.14665232163428493,20.0
-process ramp,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,58.0,0.9933333333333333,64.0,0.9666666666666667,0.38519005581625737,
+process ramp,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,58.5,0.9933333333333333,64.0,0.9733333333333334,0.38872704491537985,
 process ramp,every 10,10,False,Kalman 2-state,section 7,150,1.0,55.0,1.0,63.0,0.98,0.4153085267860397,20.0
 process ramp,every 10,10,False,Kalman 3-state,section 7,150,1.0,56.0,1.0,63.0,0.9866666666666667,0.43253635372742993,20.0
 process ramp,every 20,20,False,rule baseline,section 5 (rule baseline),150,0.9933333333333333,61.0,0.86,90.0,0.8466666666666667,0.09594582747827592,10.0
-process ramp,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,57.0,0.9866666666666667,70.0,0.98,0.34720235437626334,
+process ramp,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,57.0,0.9866666666666667,70.5,0.9733333333333334,0.3445267349579626,
 process ramp,every 20,20,False,Kalman 2-state,section 7,150,1.0,55.0,1.0,68.0,0.9733333333333334,0.3711756195062688,10.0
 process ramp,every 20,20,False,Kalman 3-state,section 7,150,1.0,57.0,0.9933333333333333,68.0,0.98,0.39079737329611725,10.0
 process ramp,every 40,40,False,rule baseline,section 5 (rule baseline),150,0.9933333333333333,60.5,0.8066666666666666,106.0,0.7933333333333333,0.04316925625518805,5.0
-process ramp,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,55.0,0.9866666666666667,82.0,0.9733333333333334,0.2506429039353132,
+process ramp,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,54.5,0.9666666666666667,81.5,0.9466666666666667,0.25646090146890843,
 process ramp,every 40,40,False,Kalman 2-state,section 7,150,1.0,55.0,1.0,80.0,0.9666666666666667,0.2798112036365602,5.0
 process ramp,every 40,40,False,Kalman 3-state,section 7,150,1.0,57.0,1.0,78.0,0.98,0.3009986414446464,5.0
 process ramp,every 20 + on demand,20,True,rule baseline,section 5 (rule baseline),150,0.9933333333333333,61.0,0.9733333333333334,65.5,0.9666666666666667,0.2173266675488647,13.313333333333333
-process ramp,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,57.0,0.9933333333333333,64.0,0.9866666666666667,0.39453043516490216,
+process ramp,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,56.0,0.9933333333333333,64.0,0.9666666666666667,0.39552923309590826,
 process ramp,every 20 + on demand,20,True,Kalman 2-state,section 7,150,1.0,55.0,1.0,60.0,0.9733333333333334,0.44943966378040123,11.833333333333334
 process ramp,every 20 + on demand,20,True,Kalman 3-state,section 7,150,1.0,57.0,0.9933333333333333,59.0,0.9533333333333334,0.46086202693364325,11.953333333333333
 process ramp,every 40 + on demand,40,True,rule baseline,section 5 (rule baseline),150,0.9933333333333333,60.5,0.9866666666666667,66.0,0.98,0.21927602035781216,8.526666666666667
-process ramp,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,55.5,0.9866666666666667,65.5,0.9733333333333334,0.3747885984716866,
+process ramp,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,54.0,0.9933333333333333,66.0,0.9733333333333334,0.37440836113596954,
 process ramp,every 40 + on demand,40,True,Kalman 2-state,section 7,150,1.0,55.0,1.0,59.5,0.98,0.4532592370620214,6.766666666666667
 process ramp,every 40 + on demand,40,True,Kalman 3-state,section 7,150,1.0,57.0,1.0,59.0,0.9666666666666667,0.463612148123866,6.973333333333334
 process step,every 5,5,False,rule baseline,section 5 (rule baseline),150,1.0,9.0,1.0,12.0,0.9933333333333333,0.37102242221400356,40.0
-process step,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,13.0,1.0,0.8365139393207452,
+process step,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,13.0,1.0,0.837839070296452,
 process step,every 5,5,False,Kalman 2-state,section 7,150,1.0,12.0,1.0,14.0,0.9866666666666667,0.8572190613611872,40.0
 process step,every 5,5,False,Kalman 3-state,section 7,150,1.0,14.0,1.0,16.0,0.9866666666666667,0.8416087966557529,40.0
 process step,every 10,10,False,rule baseline,section 5 (rule baseline),150,1.0,9.0,1.0,17.5,1.0,0.28049022889478425,20.0
-process step,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,15.5,0.9866666666666667,0.8193807385973367,
+process step,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,15.0,1.0,0.8215899452534976,
 process step,every 10,10,False,Kalman 2-state,section 7,150,1.0,12.0,1.0,17.0,0.9866666666666667,0.835422190975682,20.0
 process step,every 10,10,False,Kalman 3-state,section 7,150,1.0,14.0,1.0,19.5,0.9933333333333333,0.8224695218320455,20.0
 process step,every 20,20,False,rule baseline,section 5 (rule baseline),150,1.0,9.0,0.98,27.0,0.9666666666666667,0.18093440758260845,10.0
-process step,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,21.5,1.0,0.7739709425877623,
+process step,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,22.0,0.9933333333333333,0.7771964791132023,
 process step,every 20,20,False,Kalman 2-state,section 7,150,1.0,12.0,1.0,23.0,0.9666666666666667,0.7882563599757877,10.0
 process step,every 20,20,False,Kalman 3-state,section 7,150,1.0,14.0,1.0,24.0,0.9733333333333334,0.7804437995535685,10.0
 process step,every 40,40,False,rule baseline,section 5 (rule baseline),150,1.0,9.0,0.86,47.0,0.86,0.08681394893215892,5.0
-process step,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,29.5,1.0,0.6744901716889395,
+process step,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,30.0,0.9933333333333333,0.6625317577171286,
 process step,every 40,40,False,Kalman 2-state,section 7,150,1.0,12.0,1.0,30.0,0.9933333333333333,0.6982299494203152,5.0
 process step,every 40,40,False,Kalman 3-state,section 7,150,1.0,14.0,1.0,33.0,0.9933333333333333,0.6931986616866805,5.0
 process step,every 20 + on demand,20,True,rule baseline,section 5 (rule baseline),150,1.0,9.0,1.0,11.0,0.9933333333333333,0.4124290036513384,16.36
-process step,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,14.0,0.98,0.8256187046077992,
+process step,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,14.0,0.9733333333333334,0.8323443706109379,
 process step,every 20 + on demand,20,True,Kalman 2-state,section 7,150,1.0,12.0,1.0,13.0,0.98,0.8616954178414816,11.3
 process step,every 20 + on demand,20,True,Kalman 3-state,section 7,150,1.0,14.0,1.0,16.0,0.98,0.8478313111904473,11.406666666666666
 process step,every 40 + on demand,40,True,rule baseline,section 5 (rule baseline),150,1.0,9.0,1.0,11.0,1.0,0.42171573366232734,11.6
-process step,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,15.0,0.9933333333333333,0.8111879739986328,
+process step,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,11.0,1.0,15.0,0.9933333333333333,0.8094474315747342,
 process step,every 40 + on demand,40,True,Kalman 2-state,section 7,150,1.0,12.0,1.0,13.0,1.0,0.8669727658016662,6.266666666666667
 process step,every 40 + on demand,40,True,Kalman 3-state,section 7,150,1.0,14.0,1.0,16.0,0.9933333333333333,0.8517716603275373,6.42
 metrology ramp,every 5,5,False,rule baseline,section 5 (rule baseline),150,1.0,26.0,1.0,27.0,0.9933333333333333,0.7588497825731415,40.0
-metrology ramp,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,29.0,1.0,29.0,0.9533333333333334,0.7042005880547771,
+metrology ramp,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,28.0,1.0,29.0,0.9333333333333333,0.7037709296603263,
 metrology ramp,every 5,5,False,Kalman 2-state,section 7,150,1.0,25.5,1.0,26.0,0.9933333333333333,0.7603582909555644,40.0
 metrology ramp,every 5,5,False,Kalman 3-state,section 7,150,1.0,25.0,1.0,26.0,0.9866666666666667,0.7599790298189998,40.0
 metrology ramp,every 10,10,False,rule baseline,section 5 (rule baseline),150,1.0,34.5,1.0,35.0,0.9866666666666667,0.6949253094453737,20.0
-metrology ramp,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,35.0,1.0,36.0,0.98,0.6570280062764771,
+metrology ramp,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,35.0,1.0,36.0,0.9666666666666667,0.6524126232087557,
 metrology ramp,every 10,10,False,Kalman 2-state,section 7,150,1.0,34.0,1.0,34.0,0.98,0.6840081184051426,20.0
 metrology ramp,every 10,10,False,Kalman 3-state,section 7,150,1.0,34.0,1.0,34.0,0.9666666666666667,0.6829422885430406,20.0
 metrology ramp,every 20,20,False,rule baseline,section 5 (rule baseline),150,1.0,45.0,1.0,45.0,0.9666666666666667,0.5932343865828893,10.0
-metrology ramp,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,43.0,1.0,47.0,0.9533333333333334,0.5388426813794367,
+metrology ramp,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,42.0,1.0,47.0,0.94,0.5465968317779469,
 metrology ramp,every 20,20,False,Kalman 2-state,section 7,150,1.0,42.0,1.0,44.0,0.98,0.5913387744336501,10.0
 metrology ramp,every 20,20,False,Kalman 3-state,section 7,150,1.0,42.0,1.0,44.0,0.9733333333333334,0.5905549756430468,10.0
 metrology ramp,every 40,40,False,rule baseline,section 5 (rule baseline),150,1.0,58.0,0.9933333333333333,64.0,0.96,0.43147272515922613,5.0
-metrology ramp,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,49.0,0.9933333333333333,63.0,0.9533333333333334,0.39500146687747567,
+metrology ramp,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,48.0,0.98,62.5,0.94,0.39880652714015324,
 metrology ramp,every 40,40,False,Kalman 2-state,section 7,150,1.0,47.5,1.0,51.0,0.9533333333333334,0.46419571440091073,5.0
 metrology ramp,every 40,40,False,Kalman 3-state,section 7,150,1.0,47.5,1.0,51.0,0.9533333333333334,0.4496582847675819,5.0
 metrology ramp,every 20 + on demand,20,True,rule baseline,section 5 (rule baseline),150,1.0,45.0,1.0,45.0,0.9333333333333333,0.5950682679477571,10.1
-metrology ramp,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,42.5,1.0,47.0,0.9533333333333334,0.5464110291675964,
+metrology ramp,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,42.5,1.0,46.0,0.9333333333333333,0.5502576593106742,
 metrology ramp,every 20 + on demand,20,True,Kalman 2-state,section 7,150,1.0,42.0,1.0,42.0,0.98,0.6011622696560428,10.173333333333334
 metrology ramp,every 20 + on demand,20,True,Kalman 3-state,section 7,150,1.0,42.0,1.0,42.0,0.98,0.6027579315352514,10.22
 metrology ramp,every 40 + on demand,40,True,rule baseline,section 5 (rule baseline),150,1.0,58.0,1.0,60.5,0.8266666666666667,0.4605458740605165,5.306666666666667
-metrology ramp,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,49.0,1.0,59.5,0.9266666666666666,0.4172211848095181,
+metrology ramp,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,48.0,0.9933333333333333,60.5,0.9133333333333333,0.42085788983105016,
 metrology ramp,every 40 + on demand,40,True,Kalman 2-state,section 7,150,1.0,47.5,1.0,48.0,0.9733333333333334,0.5051078495250494,5.426666666666667
 metrology ramp,every 40 + on demand,40,True,Kalman 3-state,section 7,150,1.0,47.5,1.0,47.5,0.9733333333333334,0.504742829374529,5.466666666666667
 metrology step,every 5,5,False,rule baseline,section 5 (rule baseline),150,1.0,2.0,1.0,2.0,1.0,0.9748618600588949,40.0
-metrology step,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,2.0,1.0,2.0,0.9733333333333334,0.9389359780385591,
+metrology step,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,2.0,1.0,2.0,0.9733333333333334,0.9366789295274814,
 metrology step,every 5,5,False,Kalman 2-state,section 7,150,1.0,3.0,1.0,3.0,1.0,0.9604867813611562,40.0
 metrology step,every 5,5,False,Kalman 3-state,section 7,150,1.0,3.0,1.0,3.0,1.0,0.960056071972773,40.0
 metrology step,every 10,10,False,rule baseline,section 5 (rule baseline),150,1.0,5.0,1.0,5.0,0.9866666666666667,0.9499503357537549,20.0
-metrology step,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,5.0,1.0,5.0,0.9866666666666667,0.9103773599629644,
+metrology step,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,5.0,1.0,5.0,0.94,0.9112574619296716,
 metrology step,every 10,10,False,Kalman 2-state,section 7,150,1.0,5.0,1.0,6.0,0.9866666666666667,0.9332209846951165,20.0
 metrology step,every 10,10,False,Kalman 3-state,section 7,150,1.0,5.0,1.0,5.5,0.9866666666666667,0.9319736071554526,20.0
 metrology step,every 20,20,False,rule baseline,section 5 (rule baseline),150,1.0,8.0,1.0,9.5,0.9333333333333333,0.8968981524855045,10.0
-metrology step,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,8.0,1.0,10.0,0.9533333333333334,0.8378308839069204,
+metrology step,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,8.0,1.0,10.0,0.9666666666666667,0.8421125582786041,
 metrology step,every 20,20,False,Kalman 2-state,section 7,150,1.0,8.0,1.0,9.0,0.96,0.8874751924972859,10.0
 metrology step,every 20,20,False,Kalman 3-state,section 7,150,1.0,8.5,1.0,9.0,0.9666666666666667,0.8877031324449829,10.0
 metrology step,every 40,40,False,rule baseline,section 5 (rule baseline),150,1.0,13.0,1.0,17.0,0.9333333333333333,0.8160974247841759,5.0
-metrology step,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,14.0,1.0,17.0,0.9466666666666667,0.7542610579973673,
+metrology step,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,13.5,1.0,16.5,0.96,0.7513361991408988,
 metrology step,every 40,40,False,Kalman 2-state,section 7,150,1.0,13.5,1.0,16.0,0.9333333333333333,0.8048575154318578,5.0
 metrology step,every 40,40,False,Kalman 3-state,section 7,150,1.0,14.0,1.0,16.0,0.9466666666666667,0.8002083437371555,5.0
 metrology step,every 20 + on demand,20,True,rule baseline,section 5 (rule baseline),150,1.0,8.0,1.0,9.0,0.88,0.9067698032873898,10.193333333333333
-metrology step,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,8.0,1.0,8.0,0.9533333333333334,0.8492906424478008,
+metrology step,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,8.0,1.0,8.0,0.9666666666666667,0.8529227855247027,
 metrology step,every 20 + on demand,20,True,Kalman 2-state,section 7,150,1.0,8.0,1.0,8.0,1.0,0.8951949935237254,10.14
 metrology step,every 20 + on demand,20,True,Kalman 3-state,section 7,150,1.0,8.5,1.0,8.5,1.0,0.8971290497663414,10.113333333333333
 metrology step,every 40 + on demand,40,True,rule baseline,section 5 (rule baseline),150,1.0,13.0,1.0,14.0,0.82,0.8503696442827277,5.306666666666667
-metrology step,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,12.5,1.0,14.0,0.94,0.7809189806656093,
+metrology step,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,12.0,1.0,13.5,0.9533333333333334,0.7707712275320796,
 metrology step,every 40 + on demand,40,True,Kalman 2-state,section 7,150,1.0,13.5,1.0,14.0,0.9933333333333333,0.836810988530896,5.286666666666667
 metrology step,every 40 + on demand,40,True,Kalman 3-state,section 7,150,1.0,14.0,1.0,14.0,0.9933333333333333,0.8359774551609522,5.3
 process then metrology,every 5,5,False,rule baseline,section 5 (rule baseline),150,1.0,57.0,0.9533333333333334,78.0,0.26666666666666666,0.22068061950078136,40.0
-process then metrology,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,56.0,0.9933333333333333,72.0,0.30666666666666664,0.3293561627021538,
+process then metrology,every 5,5,False,classifier (all features),section 6 (classifier),150,1.0,55.0,0.9933333333333333,71.5,0.32666666666666666,0.33226864896303954,
 process then metrology,every 5,5,False,Kalman 2-state,section 7,150,1.0,54.0,1.0,71.0,0.24666666666666667,0.3477235073606096,40.0
 process then metrology,every 5,5,False,Kalman 3-state,section 7,150,1.0,53.0,1.0,73.0,0.22,0.33696358914276553,40.0
 process then metrology,every 10,10,False,rule baseline,section 5 (rule baseline),150,1.0,58.0,0.94,86.0,0.26666666666666666,0.20152479579965765,20.0
-process then metrology,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,55.5,0.9733333333333334,79.5,0.24,0.27949146116488116,
+process then metrology,every 10,10,False,classifier (all features),section 6 (classifier),150,1.0,55.5,0.9866666666666667,80.0,0.24666666666666667,0.2816847238973235,
 process then metrology,every 10,10,False,Kalman 2-state,section 7,150,1.0,54.0,0.9866666666666667,79.0,0.15333333333333332,0.28204067143859957,20.0
 process then metrology,every 10,10,False,Kalman 3-state,section 7,150,1.0,53.5,0.9866666666666667,80.0,0.14666666666666667,0.27233553357788837,20.0
 process then metrology,every 20,20,False,rule baseline,section 5 (rule baseline),150,1.0,59.0,0.8933333333333333,94.5,0.32,0.15445201873397782,10.0
-process then metrology,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,56.0,0.96,88.0,0.28,0.21864128013897458,
+process then metrology,every 20,20,False,classifier (all features),section 6 (classifier),150,1.0,55.0,0.96,88.5,0.2733333333333333,0.21183602756133513,
 process then metrology,every 20,20,False,Kalman 2-state,section 7,150,1.0,54.5,0.9866666666666667,85.0,0.3,0.24048522252319857,10.0
 process then metrology,every 20,20,False,Kalman 3-state,section 7,150,1.0,54.0,0.9933333333333333,87.0,0.26,0.22546644216260053,10.0
 process then metrology,every 40,40,False,rule baseline,section 5 (rule baseline),150,1.0,58.0,0.8133333333333334,108.0,0.52,0.08458498253020852,5.0
-process then metrology,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,53.0,0.9,97.0,0.4066666666666667,0.14970670745311732,
+process then metrology,every 40,40,False,classifier (all features),section 6 (classifier),150,1.0,53.0,0.8933333333333333,98.0,0.4266666666666667,0.14657523956236893,
 process then metrology,every 40,40,False,Kalman 2-state,section 7,150,1.0,54.5,0.9733333333333334,94.0,0.4866666666666667,0.15812964406635474,5.0
 process then metrology,every 40,40,False,Kalman 3-state,section 7,150,1.0,54.0,0.9733333333333334,95.0,0.44666666666666666,0.14683156433096636,5.0
 process then metrology,every 20 + on demand,20,True,rule baseline,section 5 (rule baseline),150,1.0,59.0,0.92,85.0,0.24,0.20956322190382087,12.186666666666667
-process then metrology,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,54.0,0.9866666666666667,80.0,0.23333333333333334,0.27636886344886785,
+process then metrology,every 20 + on demand,20,True,classifier (all features),section 6 (classifier),150,1.0,55.0,0.9866666666666667,79.0,0.22666666666666666,0.2761761703697878,
 process then metrology,every 20 + on demand,20,True,Kalman 2-state,section 7,150,1.0,54.5,0.9866666666666667,75.0,0.26,0.26603081908548215,11.64
 process then metrology,every 20 + on demand,20,True,Kalman 3-state,section 7,150,1.0,54.0,0.98,76.5,0.24666666666666667,0.24598644280121174,12.06
 process then metrology,every 40 + on demand,40,True,rule baseline,section 5 (rule baseline),150,1.0,58.0,0.9133333333333333,86.0,0.24666666666666667,0.18532275092899683,7.566666666666666
-process then metrology,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,54.0,0.9733333333333334,81.5,0.22,0.2500047126566195,
+process then metrology,every 40 + on demand,40,True,classifier (all features),section 6 (classifier),150,1.0,53.0,0.9733333333333334,81.5,0.22,0.25299738314798437,
 process then metrology,every 40 + on demand,40,True,Kalman 2-state,section 7,150,1.0,54.5,0.9733333333333334,78.5,0.26666666666666666,0.2070126199451044,6.54
 process then metrology,every 40 + on demand,40,True,Kalman 3-state,section 7,150,1.0,54.0,0.9533333333333334,83.0,0.24,0.17630810741483974,6.953333333333333
