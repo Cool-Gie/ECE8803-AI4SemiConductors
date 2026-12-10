@@ -25,6 +25,10 @@ Install the project dependencies from the repository root:
 
 `DriftDiagnosis.ipynb` reads the simulator directly from `DataSimulator.ipynb`, so the two must sit in the same folder. It needs scikit-learn 1.0 or newer; its first cell checks the installed versions. Open it and run all cells. `QUICK = True` in the setup cell gives a short check run in under a minute (results go to `results_quick/` and are not the reported numbers).
 
+```
+pip install -r requirements.txt
+```
+
 ## Demo
 
 An interactive demo of `DriftDiagnosis.ipynb`: pick a scenario, fault size, onset, reference policy and seed, and see how the default rule, tuned rule, classifier and Kalman filter diagnose one simulated 200-run history.
