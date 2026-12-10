@@ -2,25 +2,26 @@
 
 ## Distinguishing Semiconductor Process Drift from Sensor Bias
 
-Sensor readings used throughout the semiconductor manufacturing process can indicate a drift in the etching process or a problem with the sensor itself. Distinguishing between these causes is important because they require different responses, such as adjusting the etch formula or recalibrating a sensor. This project will investigate whether a model can distinguish process drift from sensor drift using relationships between multiple sensor measurements.
+Sensor readings used throughout the semiconductor manufacturing process can indicate a drift in the etching process or a problem with the sensor itself. Distinguishing between these causes is important because they require different responses, such as adjusting the etch formula or recalibrating a sensor. This project investigates whether a model can distinguish process drift from sensor drift using relationships between multiple sensor measurements.
 
-We will create a model to distinguish between process disturbances and sensor drift using filtering, SPC, and fault classification. Using the datasets available in Module 5, we will create scenarios to simulate sensor drifts and at the same time process faults. The model will then classify the source of the observed deviations.
+We create models to distinguish process disturbances from sensor drift using filtering, statistical process control, and fault classification. Using the datasets available in Module 5, we simulate sensor drift and process faults, then classify the source of the observed deviations.
 
-Performance will be evaluated using detection delay, false-alarm rate, and classification accuracy for each drift type. We will also examine cases where the measurements do not clearly identify the cause. The goal is to determine when the model can support a maintenance decision and when additional measurements are needed. We will demonstrate the method on simulated process data and discuss its applicability and limitations for semiconductor equipment.
+Performance is evaluated using detection delay, false-alarm rate, and classification accuracy for each drift type. We also examine cases where the measurements do not clearly identify the cause. The goal is to determine when a model can support a maintenance decision and when additional measurements are needed.
 
-## Running the notebooks
+## Project files
 
-| Notebook | What it does | Run time |
+| Notebook or directory | What it does | Outputs / notes |
 |---|---|---|
-| `DataAnalysis.ipynb` | Analysis of the course data sets | short |
-| `DataSimulator.ipynb` | CD-stream simulator with reference measurements; writes `synthetic_output/` | short |
-| `GaugeStudy.ipynb` | Gauge R&R and what a repeatability study can and cannot show; writes `gauge_output/` | about 1 min |
-| `DriftDiagnosis.ipynb` | Rule baseline, ML classifier, Kalman filter, reference scheduling and ablations; writes `results/` | about 2 min (full) |
+| `DataAnalysis.ipynb` | Analysis of the course data sets | — |
+| `DataSimulator.ipynb` | Simulates CD streams with reference measurements | Writes `synthetic_output/` |
+| `GaugeStudy.ipynb` | Gauge R&R analysis and discussion of what a repeatability study can and cannot show | Writes `gauge_output/` |
+| `DriftDiagnosis.ipynb` | Rule baseline, ML classifier, Kalman filter, reference scheduling, and ablations | Writes `results/`; about 2 minutes for a full run |
+| `RobustnessEval.ipynb` | Evaluates how the DriftDiagnosis methods perform under variations in measurement noise, process variability, reference availability, and fault behavior | Writes `robustness_results/` by default; `QUICK = True` writes `robustness_results_quick/` |
+| `models/` | Contains the frozen model bundle used by the evaluation notebooks | Includes `frozen_models.pkl` |
 
-Setup:
+## Setup
 
-```
+Install the project dependencies from the repository root:
+
+```bash
 pip install -r requirements.txt
-```
-
-`DriftDiagnosis.ipynb` reads the simulator directly from `DataSimulator.ipynb`, so the two must sit in the same folder. It needs scikit-learn 1.0 or newer; its first cell checks the installed versions. Open it and run all cells. `QUICK = True` in the setup cell gives a short check run in under a minute (results go to `results_quick/` and are not the reported numbers).
